@@ -26,6 +26,12 @@ import { GrupoMenuModule } from './referenciales/parametros/grupo-menu/grupo-men
 import { MenuRolModule } from './referenciales/parametros/menu-rol/menu-rol.module';
 import { TiposDocumentoModule } from './referenciales/parametros/tipos-documento/tipos-documento.module';
 import { EspecialidadesModule } from './medico/especialidades/especialidades.module';
+import { MedicosModule } from './medico/medicos/medicos.module';
+import { PacientesModule } from './medico/pacientes/pacientes.module';
+import { PacientesAsignadosModule } from './medico/pacientes-asignados/pacientes-asignados.module';
+import { FichasMedicasModule } from './medico/fichas-medicas/fichas-medicas.module';
+import { FichaHistorialModule } from './medico/ficha-historial/ficha-historial.module';
+import { CitasMedicasModule } from './medico/citas-medicas/citas-medicas.module';
 
 @Module({
   imports: [
@@ -68,6 +74,12 @@ import { EspecialidadesModule } from './medico/especialidades/especialidades.mod
     MenuRolModule,
     TiposDocumentoModule,
     EspecialidadesModule,
+    MedicosModule,
+    PacientesModule,
+    PacientesAsignadosModule,
+    FichasMedicasModule,
+    FichaHistorialModule,
+    CitasMedicasModule,
   ],
   controllers: [AppController],
   providers: [AppService],
